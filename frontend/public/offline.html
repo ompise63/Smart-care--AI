@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartCare — Offline</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f4f8fc;
+        color: #102a43;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 1.5rem;
+      }
+      .card {
+        max-width: 480px;
+        background: #ffffff;
+        border: 1px solid #d9e2ec;
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: 0 10px 30px rgba(11, 99, 206, 0.08);
+      }
+      h1 { color: #0b63ce; margin-top: 0; font-size: 1.5rem; }
+      .emergency {
+        background: #fff5f5;
+        border-left: 4px solid #d62828;
+        padding: 0.75rem 1rem;
+        border-radius: 8px;
+        margin: 1rem 0;
+      }
+      button {
+        background: #0b63ce;
+        color: #fff;
+        border: none;
+        padding: 0.75rem 1.25rem;
+        border-radius: 10px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>You are currently offline</h1>
+      <p>
+        SmartCare needs an active internet connection for AI chat and appointment requests.
+        Please check your connection and try again.
+      </p>
+      <div class="emergency">
+        <strong>Medical Emergency?</strong><br />
+        Call <strong>112</strong> or <strong>108</strong> immediately, or visit the nearest Emergency Department.
+      </div>
+      <button onclick="window.location.reload()">Retry Connection</button>
+    </div>
+  </body>
+</html>
